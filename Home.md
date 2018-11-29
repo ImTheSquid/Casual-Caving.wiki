@@ -1,4 +1,4 @@
-# **Welcome to the Casual-Caving wiki!**
+# **Welcome to the Casual Caving wiki!**
 
 We are working hard to develop this game, and it should be out sometime in 2019. 
 
